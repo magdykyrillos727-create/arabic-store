@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لوحة إدارة المتجر</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="bar"><a class="logo" href="index.html">← المتجر</a><b>لوحة الإدارة</b></div></header>
+<main>
+<div class="panel"><b>إعدادات</b><label for="sn">اسم المتجر</label><input class="f" id="sn"><label for="swa">رقم واتساب المتجر (بكود الدولة بدون +)</label><input class="f" id="swa" inputmode="numeric"><br><br><button class="btn" id="ss">حفظ الإعدادات</button> <span id="sm" class="muted"></span></div>
+<div class="panel"><b id="ft">إضافة منتج</b>
+<label for="pn">الاسم</label><input class="f" id="pn"><label for="pc">القسم</label><input class="f" id="pc" list="cl"><datalist id="cl"></datalist>
+<label for="pp">السعر (ج.م)</label><input class="f" id="pp" type="number" min="0"><label for="po">السعر قبل الخصم (اختياري)</label><input class="f" id="po" type="number" min="0">
+<label for="pst">المخزون</label><input class="f" id="pst" type="number" min="0"><label for="pv">الاختيارات مفصولة بفاصلة (مقاسات/ألوان)</label><input class="f" id="pv"><label for="pd">الوصف</label><textarea class="f" id="pd" rows="2"></textarea>
+<div class="err" id="pe"></div><button class="btn" id="psv">حفظ المنتج</button> <button class="btn alt" id="pcn" hidden>إلغاء التعديل</button></div>
+<div class="panel"><b>المنتجات</b><div class="scroll"><table><thead><tr><th>المنتج</th><th>السعر</th><th>المخزون</th><th></th></tr></thead><tbody id="pt"></tbody></table></div></div>
+<div class="panel"><b>الطلبات</b><div class="scroll"><table><thead><tr><th>رقم</th><th>العميل</th><th>الإجمالي</th><th>الحالة</th></tr></thead><tbody id="ot"></tbody></table></div><p class="muted">البيانات محفوظة في متصفحك فقط (نموذج توضيحي بدون خادم).</p></div>
+</main>
+<script src="data.js"></script><script src="lib.js"></script><script src="admin.js"></script></body></html>
